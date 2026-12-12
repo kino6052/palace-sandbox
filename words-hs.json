@@ -1,0 +1,2565 @@
+[
+ {
+  "id": "deng1",
+  "hanzi": "灯",
+  "pinyin": "dēng",
+  "gloss": "lamp, light (e.g. {{word:kai1}} {{word:deng1}}, \"turn on the light\")",
+  "pos": "noun",
+  "necessity": 2,
+  "topics": [
+   "home-electronics"
+  ]
+ },
+ {
+  "id": "gao1",
+  "hanzi": "高",
+  "pinyin": "gāo",
+  "gloss": "tall, high",
+  "pos": "adjective",
+  "necessity": 2,
+  "topics": [
+   "size"
+  ]
+ },
+ {
+  "id": "jian1",
+  "hanzi": "间",
+  "pinyin": "jiān",
+  "gloss": "between, the space between (e.g. {{word:zhong1}}-{{word:jian1}}, \"the middle\"; {{word:kong1}}-{{word:jian1}}, \"space\")",
+  "pos": "noun",
+  "necessity": 2,
+  "topics": [
+   "middle-and-among"
+  ]
+ },
+ {
+  "id": "jia4zhi2",
+  "hanzi": "价值",
+  "pinyin": "jiàzhí",
+  "gloss": "value, worth; how much something is worth",
+  "pos": "noun",
+  "necessity": 2,
+  "topics": [
+   "money-wealth-and-value"
+  ]
+ },
+ {
+  "id": "jiu4",
+  "hanzi": "就",
+  "pinyin": "jiù",
+  "gloss": "then, right away, just; right before the verb, after the who ({{word:ru2guo3}} {{word:ni3}} {{word:lai2}}, {{word:wo3}} {{word:jiu4}} {{word:deng3}} {{word:ni3}}, \"if you come, I will wait for you\"; {{word:wo3}} {{word:xian4}}-{{word:zai4}} {{word:jiu4}} {{word:qu4}}, \"I am going right now\")",
+  "pos": "adverb",
+  "necessity": 2,
+  "topics": [
+   "just-then-and-finally"
+  ]
+ },
+ {
+  "id": "luan4",
+  "hanzi": "乱",
+  "pinyin": "luàn",
+  "gloss": "messy, in a mess; {{word:zuo4}}-{{word:luan4}}, \"make a mess\"",
+  "pos": "adjective",
+  "necessity": 2,
+  "topics": [
+   "empty-messy-clear"
+  ]
+ },
+ {
+  "id": "mai3",
+  "hanzi": "买",
+  "pinyin": "mǎi",
+  "gloss": "to buy; {{word:mai3}} {{word:dong1xi}}-{{word:de}} {{word:di4}}-{{light:fang1}}, \"market, shop\"",
+  "pos": "verb",
+  "necessity": 2,
+  "topics": [
+   "buying-and-selling"
+  ]
+ },
+ {
+  "id": "mao2",
+  "hanzi": "毛",
+  "pinyin": "máo",
+  "gloss": "hair, fur, feathers; {{word:tou2}}-{{word:fa1}}, \"hair on the head\"",
+  "pos": "noun",
+  "necessity": 2,
+  "topics": [
+   "trunk-and-skin"
+  ]
+ },
+ {
+  "id": "ming2",
+  "hanzi": "明",
+  "pinyin": "míng",
+  "gloss": "bright, light, clear",
+  "pos": "adjective",
+  "necessity": 2,
+  "topics": [
+   "bright-dark-quiet-noisy"
+  ]
+ },
+ {
+  "id": "suan4",
+  "hanzi": "算",
+  "pinyin": "suàn",
+  "gloss": "to calculate, count, work out; {{word:suan4}}-{{word:de}} {{word:gong1}}-{{word:ju4}}, \"computer\"",
+  "pos": "verb",
+  "necessity": 2,
+  "topics": [
+   "sums"
+  ]
+ },
+ {
+  "id": "tong1",
+  "hanzi": "通",
+  "pinyin": "tōng",
+  "gloss": "to go through, lead to; open, not blocked (e.g. {{word:tong1}}-{{word:guo4}} {{word:zhe4}}-ge {{word:di4}}-{{light:fang1}}, \"go through this place\"; {{word:lu4}} {{word:tong1}}-{{word:dao4}} {{word:jia1}}, \"the road leads home\"; {{word:lu4}} {{word:bu4}} {{word:tong1}}, \"the road is blocked\")",
+  "pos": "verb",
+  "necessity": 2,
+  "topics": [
+   "passing-through-and-across"
+  ]
+ },
+ {
+  "id": "wang3",
+  "hanzi": "网",
+  "pinyin": "wǎng",
+  "gloss": "net, web; the internet (e.g. {{word:zai4}} {{word:wang3}}-{{word:shang4}}, \"online\")",
+  "pos": "noun",
+  "necessity": 2,
+  "topics": [
+   "internet-and-websites"
+  ]
+ },
+ {
+  "id": "xian4",
+  "hanzi": "线",
+  "pinyin": "xiàn",
+  "gloss": "line, rope, hair, thread, cord, flexible long thing",
+  "pos": "noun",
+  "necessity": 2,
+  "topics": [
+   "materials"
+  ]
+ },
+ {
+  "id": "zhe3",
+  "hanzi": "者",
+  "pinyin": "zhě",
+  "gloss": "the one who: after a verb, the person who does it; {{word:xue2}}-{{word:zhe3}}, a scholar; {{word:zuo4}}-{{word:zhe3}}, the author",
+  "pos": "noun/suffix",
+  "necessity": 2,
+  "topics": [
+   "particles"
+  ]
+ },
+ {
+  "id": "zhen1",
+  "hanzi": "真",
+  "pinyin": "zhēn",
+  "gloss": "true, real, genuine, actual",
+  "pos": "adjective",
+  "necessity": 2,
+  "topics": [
+   "true-real-and-fake"
+  ]
+ },
+ {
+  "id": "zhong1",
+  "hanzi": "中",
+  "pinyin": "zhōng",
+  "gloss": "middle, center (e.g. {{word:zhong1}}-{{word:jian1}}, \"in the middle\")",
+  "pos": "noun",
+  "necessity": 2,
+  "topics": [
+   "middle-and-among"
+  ]
+ },
+ {
+  "id": "ba3",
+  "hanzi": "把",
+  "pinyin": "bǎ",
+  "gloss": "grammatical object-introducing particle; used to implement the transitive state-change framework",
+  "pos": "particle",
+  "necessity": 3,
+  "topics": [
+   "particles"
+  ]
+ },
+ {
+  "id": "bai2",
+  "hanzi": "白",
+  "pinyin": "bái",
+  "gloss": "white; with {{word:se4}}, the colour: {{word:bai2}}-{{word:se4}}",
+  "pos": "adjective",
+  "necessity": 3,
+  "topics": [
+   "colours"
+  ]
+ },
+ {
+  "id": "bang1",
+  "hanzi": "帮",
+  "pinyin": "bāng",
+  "gloss": "to help; before a person and a verb, help them do it (e.g. {{word:bang1}} {{word:wo3}} {{word:kan4}} {{word:yi1}}-{{word:xia4}}, \"take a look for me\")",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "helping-and-supporting"
+  ]
+ },
+ {
+  "id": "bian1",
+  "hanzi": "边",
+  "pinyin": "biān",
+  "gloss": "side, edge; joins {{word:zhe4}} or {{word:na4}} via a hyphen to form a place word (e.g. {{word:zhe4}}-{{word:bian1}}, \"this side\"; {{word:na4}}-{{word:bian1}}, \"that side\")",
+  "pos": "noun/suffix",
+  "necessity": 3,
+  "topics": [
+   "beside-and-around"
+  ]
+ },
+ {
+  "id": "bie2",
+  "hanzi": "别",
+  "pinyin": "bié",
+  "gloss": "other; before a verb, don't: {{word:bie2}}-{{word:de}}, other; {{word:bie2}}-{{word:ren2}}, other people",
+  "pos": "adjective/adverb",
+  "necessity": 3,
+  "topics": [
+   "no-and-not"
+  ]
+ },
+ {
+  "id": "bi2zi",
+  "hanzi": "鼻子",
+  "pinyin": "bízi",
+  "gloss": "nose, snout, protuberance",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "head-and-face"
+  ]
+ },
+ {
+  "id": "che1",
+  "hanzi": "车",
+  "pinyin": "chē",
+  "gloss": "car, vehicle; anything on wheels that carries people or things",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "vehicles"
+  ]
+ },
+ {
+  "id": "ci2",
+  "hanzi": "词",
+  "pinyin": "cí",
+  "gloss": "word",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "words-and-characters"
+  ]
+ },
+ {
+  "id": "da3",
+  "hanzi": "打",
+  "pinyin": "dǎ",
+  "gloss": "to hit, fight, battle, challenge, compete against",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "hitting-and-bumping"
+  ]
+ },
+ {
+  "id": "de2",
+  "hanzi": "得",
+  "pinyin": "dé",
+  "gloss": "to get, obtain, acquire, come to have; combines with a de-nominalized verb phrase to express acquiring an abstract result (e.g. de zhidao-de, \"to learn\", literally \"to obtain the known-thing\")",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "getting-and-receiving"
+  ]
+ },
+ {
+  "id": "deng3",
+  "hanzi": "等",
+  "pinyin": "děng",
+  "gloss": "to wait",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "meeting-and-parting"
+  ]
+ },
+ {
+  "id": "di4",
+  "hanzi": "地",
+  "pinyin": "dì",
+  "gloss": "floor, horizontal surface, platform; before a number, the order: {{word:di4}}-{{word:yi1}}, first; {{word:di4}}-{{word:er4}}, second",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "house-and-doors"
+  ]
+ },
+ {
+  "id": "dian3",
+  "hanzi": "点",
+  "pinyin": "diǎn",
+  "gloss": "o'clock, after a number ({{word:san1}}-{{word:dian3}}, \"three o'clock\"); a little: {{word:yi1}}-{{word:dian3}} (\"a bit\"), as in {{word:da4}} {{word:yi1}}-{{word:dian3}}, \"a bit bigger\"",
+  "pos": "noun/measure word",
+  "necessity": 3,
+  "topics": [
+   "clock"
+  ]
+ },
+ {
+  "id": "ding4",
+  "hanzi": "定",
+  "pinyin": "dìng",
+  "gloss": "fixed, settled; to settle: {{word:yi1}}-{{word:ding4}}, surely; {{word:jue2}}-{{word:ding4}}, to decide",
+  "pos": "adjective/verb",
+  "necessity": 3,
+  "topics": [
+   "choosing-and-deciding"
+  ]
+ },
+ {
+  "id": "dui4",
+  "hanzi": "对",
+  "pinyin": "duì",
+  "gloss": "facing, towards, regarding, beneficial to; correct",
+  "pos": "preposition/coverb",
+  "necessity": 3,
+  "topics": [
+   "words-before-nouns"
+  ]
+ },
+ {
+  "id": "er3duo",
+  "hanzi": "耳朵",
+  "pinyin": "ěrduo",
+  "gloss": "ear: {{word:er3duo}} {{word:bu4}} {{word:hao3}}, {{word:ting1}}-{{word:bu4}}-{{word:dao4}}, the ears are bad, (I) can't hear",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "head-and-face"
+  ]
+ },
+ {
+  "id": "fa3",
+  "hanzi": "法",
+  "pinyin": "fǎ",
+  "gloss": "method, way; law: {{word:fang1}}-{{word:fa3}}, a method; {{word:kan4}}-{{word:fa3}}, a view; {{word:shuo1}}-{{word:fa3}}, a way of saying it",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "ways-and-methods"
+  ]
+ },
+ {
+  "id": "fang4",
+  "hanzi": "放",
+  "pinyin": "fàng",
+  "gloss": "to put, place, set down; with bǎ, says where a thing goes (e.g. {{word:ba3}} {{word:yi1fu}} {{word:fang4}} {{word:zai4}} {{word:di4}}-{{word:shang4}}, \"put the clothes on the floor\")",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "putting-and-placing"
+  ]
+ },
+ {
+  "id": "fei1",
+  "hanzi": "飞",
+  "pinyin": "fēi",
+  "gloss": "to fly",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "walking-and-running"
+  ]
+ },
+ {
+  "id": "gong1",
+  "hanzi": "工",
+  "pinyin": "gōng",
+  "gloss": "work, labour: {{word:gong1}}-{{word:ju4}}, a tool; {{word:gong1}}-{{word:ren2}}, a worker",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "work-and-effort"
+  ]
+ },
+ {
+  "id": "guan1",
+  "hanzi": "关",
+  "pinyin": "guān",
+  "gloss": "to close, shut; to turn off (e.g. {{word:guan1}} {{word:huo3}}, \"turn off the fire\")",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "opening-and-closing"
+  ]
+ },
+ {
+  "id": "guan1xi",
+  "hanzi": "关系",
+  "pinyin": "guānxi",
+  "gloss": "relationship, connection; {{word:mei2}}-{{word:you3}} {{word:guan1xi}}, \"it doesn't matter\"",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "friends-and-neighbours"
+  ]
+ },
+ {
+  "id": "guo2",
+  "hanzi": "国",
+  "pinyin": "guó",
+  "gloss": "country, nation",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "country-and-nation"
+  ]
+ },
+ {
+  "id": "guo3",
+  "hanzi": "果",
+  "pinyin": "guǒ",
+  "gloss": "fruit, what a plant bears; {{word:shui3}}-{{word:guo3}}, fruit to eat",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "fruit"
+  ]
+ },
+ {
+  "id": "hao4",
+  "hanzi": "号",
+  "pinyin": "hào",
+  "gloss": "sequence marker, number identity, ordinal number prefix",
+  "pos": "particle",
+  "necessity": 3,
+  "topics": [
+   "ordinals"
+  ]
+ },
+ {
+  "id": "he1",
+  "hanzi": "喝",
+  "pinyin": "hē",
+  "gloss": "to drink (e.g. {{word:he1}} {{word:shui3}}, \"drink water\")",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "eating-and-drinking"
+  ]
+ },
+ {
+  "id": "hei1",
+  "hanzi": "黑",
+  "pinyin": "hēi",
+  "gloss": "black; with {{word:se4}}, the colour: {{word:hei1}}-{{word:se4}}",
+  "pos": "adjective",
+  "necessity": 3,
+  "topics": [
+   "colours"
+  ]
+ },
+ {
+  "id": "hong2",
+  "hanzi": "红",
+  "pinyin": "hóng",
+  "gloss": "red; with {{word:se4}}, the colour: {{word:hong2}}-{{word:se4}}",
+  "pos": "adjective",
+  "necessity": 3,
+  "topics": [
+   "colours"
+  ]
+ },
+ {
+  "id": "hui4",
+  "hanzi": "会",
+  "pinyin": "huì",
+  "gloss": "will, going to (marks a predicted or future action); placed before a verb the same way {{word:neng2}} is; after {{word:xue2}}, {{word:xue2}}-{{word:hui4}} is \"learn until you can\"",
+  "pos": "auxiliary",
+  "necessity": 3,
+  "topics": [
+   "helping-words"
+  ]
+ },
+ {
+  "id": "ji1",
+  "hanzi": "机",
+  "pinyin": "jī",
+  "gloss": "machine (e.g. {{word:shou3}}-{{word:ji1}}, \"phone\"; {{word:fei1}}-{{word:ji1}}, \"plane\"; {{word:ji1}}-{{word:qi4}}, \"machinery\")",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "home-electronics"
+  ]
+ },
+ {
+  "id": "jiao4",
+  "hanzi": "叫",
+  "pinyin": "jiào",
+  "gloss": "to call, be named; to produce an animal vocalization under the Quote Partition; before a person and a verb, to tell, have, or let them do it (e.g. {{word:jiao4}} {{word:ta1}} {{word:jin4}}-{{word:lai2}}, \"let him in\"; {{word:bu4}} {{word:jiao4}}, \"won't let\")",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "saying-and-calling"
+  ]
+ },
+ {
+  "id": "ju4",
+  "hanzi": "具",
+  "pinyin": "jù",
+  "gloss": "tool, thing to use, in words: {{word:gong1}}-{{word:ju4}}, a tool",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "repairs"
+  ]
+ },
+ {
+  "id": "kai1",
+  "hanzi": "开",
+  "pinyin": "kāi",
+  "gloss": "to open; to turn on (e.g. {{word:bao1}} {{word:kai1}} {{word:le}}, \"the box is open\")",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "opening-and-closing"
+  ]
+ },
+ {
+  "id": "ke3",
+  "hanzi": "可",
+  "pinyin": "kě",
+  "gloss": "worth doing, -able (before a verb): {{word:ke3}}-{{word:ai4}}, lovely; {{word:ke3}}-{{word:pa4}}, frightening; {{word:ke3}}-{{word:yong4}}, usable. {{word:ke3neng2}} (maybe) is one word, learned whole",
+  "pos": "prefix",
+  "necessity": 3,
+  "topics": [
+   "particles"
+  ]
+ },
+ {
+  "id": "kong1",
+  "hanzi": "空",
+  "pinyin": "kōng",
+  "gloss": "empty (e.g. {{word:bao1}} {{word:shi4}} {{word:kong1}}-{{word:de}}, \"the box is empty\"; {{word:kong1}}-{{word:jian1}}, \"space, room\")",
+  "pos": "adjective",
+  "necessity": 3,
+  "topics": [
+   "empty-messy-clear"
+  ]
+ },
+ {
+  "id": "kuai4",
+  "hanzi": "快",
+  "pinyin": "kuài",
+  "gloss": "fast, quick; before a verb, quickly ({{word:kuai4}} {{word:lai2}}!, \"come quickly!\")",
+  "pos": "adjective",
+  "necessity": 3,
+  "topics": [
+   "fast-slow-and-in-a-hurry"
+  ]
+ },
+ {
+  "id": "lao3",
+  "hanzi": "老",
+  "pinyin": "lǎo",
+  "gloss": "old (people, animals, plants); {{word:bu4}} {{word:lao3}}, \"young\"",
+  "pos": "adjective",
+  "necessity": 3,
+  "topics": [
+   "new-and-old"
+  ]
+ },
+ {
+  "id": "li4",
+  "hanzi": "力",
+  "pinyin": "lì",
+  "gloss": "strength, force (e.g. {{word:you3}} {{word:li4}}, \"strong\"; {{word:li4}}-{{word:qi4}}, \"a body's strength\"; {{word:neng2}}-{{word:li4}}, \"ability\")",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "strong-and-weak-body-and-force"
+  ]
+ },
+ {
+  "id": "liu2",
+  "hanzi": "留",
+  "pinyin": "liú",
+  "gloss": "to stay, remain, keep, endure, protect",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "meeting-and-parting"
+  ]
+ },
+ {
+  "id": "lu4",
+  "hanzi": "路",
+  "pinyin": "lù",
+  "gloss": "road, path, street; the way to a place",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "the-road"
+  ]
+ },
+ {
+  "id": "mian4",
+  "hanzi": "面",
+  "pinyin": "miàn",
+  "gloss": "side, face, surface; binds to a directional root via a hyphen to form a location noun (e.g. {{word:xia4}}-{{word:mian4}}, \"below\")",
+  "pos": "noun/suffix",
+  "necessity": 3,
+  "topics": [
+   "front-and-back"
+  ]
+ },
+ {
+  "id": "mo1",
+  "hanzi": "摸",
+  "pinyin": "mō",
+  "gloss": "to touch, feel, pet, perceive by contact",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "smell-taste-touch-and-feeling"
+  ]
+ },
+ {
+  "id": "na3",
+  "hanzi": "哪",
+  "pinyin": "nǎ",
+  "gloss": "which: {{word:na3}}-{{word:li3}}, where; {{word:na3}}-ge, which one",
+  "pos": "pronoun",
+  "necessity": 3,
+  "topics": [
+   "question-words"
+  ]
+ },
+ {
+  "id": "nan2",
+  "hanzi": "难",
+  "pinyin": "nán",
+  "gloss": "difficult, hard to do; before {{word:kan4}}, {{word:ting1}} or {{word:chi1}}, unpleasant to see, hear or eat (e.g. {{word:nan2}}-{{word:kan4}}, \"ugly\")",
+  "pos": "adjective",
+  "necessity": 3,
+  "topics": [
+   "hard-and-difficult"
+  ]
+ },
+ {
+  "id": "ping2",
+  "hanzi": "平",
+  "pinyin": "píng",
+  "gloss": "flat, level, even: {{word:lu4}} {{word:hen3}} {{word:ping2}}, the road is flat; {{word:shui3}}-{{word:ping2}}, level",
+  "pos": "adjective",
+  "necessity": 3,
+  "topics": [
+   "flat-straight-curved"
+  ]
+ },
+ {
+  "id": "qi4",
+  "hanzi": "气",
+  "pinyin": "qì",
+  "gloss": "air, gas, breath (in everyday Mandarin, air is {{word:kong1}}-{{word:qi4}})",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "air-wind-and-storms"
+  ]
+ },
+ {
+  "id": "qi3",
+  "hanzi": "起",
+  "pinyin": "qǐ",
+  "gloss": "to rise, get up; begin; composes with a verb via a hyphen to mark the start of an action (e.g. {{word:shuo1}}-{{word:qi3}}, \"to bring up/mention\")",
+  "pos": "verb/directional",
+  "necessity": 3,
+  "topics": [
+   "walking-and-running"
+  ]
+ },
+ {
+  "id": "qiu2",
+  "hanzi": "球",
+  "pinyin": "qiú",
+  "gloss": "ball, sphere: {{word:wan2r}} {{word:qiu2}}, play with a ball; {{word:di4}}-{{word:qiu2}}, the Earth",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "games-and-toys"
+  ]
+ },
+ {
+  "id": "se4",
+  "hanzi": "色",
+  "pinyin": "sè",
+  "gloss": "colour, in words: {{word:bai2}}-{{word:se4}}, white; {{word:yan2se4}}, colour",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "colours"
+  ]
+ },
+ {
+  "id": "sheng1",
+  "hanzi": "生",
+  "pinyin": "shēng",
+  "gloss": "to give birth, be born; to bring forth (e.g. {{word:zhi2wu4}} {{word:sheng1}}-{{word:de}} {{word:dong1xi}}, \"fruit\"; {{word:fei1}}-{{word:de}} {{word:dong4}}-{{word:wu4}} {{word:sheng1}}-{{word:de}} {{word:dong1xi}}, \"egg\")",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "birth-and-death"
+  ]
+ },
+ {
+  "id": "sheng1yin1",
+  "hanzi": "声音",
+  "pinyin": "shēngyīn",
+  "gloss": "sound, noise, voice",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "hearing-and-sounds"
+  ]
+ },
+ {
+  "id": "shui4jiao4",
+  "hanzi": "睡觉",
+  "pinyin": "shuìjiào",
+  "gloss": "to sleep, rest, be inactive; sleeping, asleep",
+  "pos": "verb/adjective",
+  "necessity": 3,
+  "topics": [
+   "waking-and-sleeping"
+  ]
+ },
+ {
+  "id": "tang3",
+  "hanzi": "躺",
+  "pinyin": "tǎng",
+  "gloss": "to lie (down); {{word:tang3}}-{{word:xia4}}, \"lie down\"",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "posture"
+  ]
+ },
+ {
+  "id": "ti2",
+  "hanzi": "题",
+  "pinyin": "tí",
+  "gloss": "question, problem, topic: {{word:wen4}}-{{word:ti2}}, a question, a problem",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "teaching-homework-and-questions"
+  ]
+ },
+ {
+  "id": "tian2",
+  "hanzi": "甜",
+  "pinyin": "tián",
+  "gloss": "sweet, fragrant, cute, innocent, adorable",
+  "pos": "adjective",
+  "necessity": 3,
+  "topics": [
+   "tastes"
+  ]
+ },
+ {
+  "id": "tong2",
+  "hanzi": "同",
+  "pinyin": "tóng",
+  "gloss": "same, together: {{word:bu4}}-{{word:tong2}}, different; {{word:tong2}}-{{word:xue2}}, classmate; {{word:tong2}}-{{word:yang4}}, the same way",
+  "pos": "adjective",
+  "necessity": 3,
+  "topics": [
+   "same-and-equal"
+  ]
+ },
+ {
+  "id": "tu2",
+  "hanzi": "图",
+  "pinyin": "tú",
+  "gloss": "picture, drawing; {{word:di4}}-{{word:tu2}}, a map: its {{word:shang4}}-{{word:bian1}} is north",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "art-and-drawing"
+  ]
+ },
+ {
+  "id": "wan3",
+  "hanzi": "晚",
+  "pinyin": "wǎn",
+  "gloss": "late; evening: {{word:wan3}}-{{light:shang4}}, evening, night; {{word:hen3}} {{word:wan3}} {{word:le}}, it's late",
+  "pos": "adjective",
+  "necessity": 3,
+  "topics": [
+   "times-of-day"
+  ]
+ },
+ {
+  "id": "wan2r",
+  "hanzi": "玩儿",
+  "pinyin": "wánr",
+  "gloss": "to play, have fun, engage in recreation; playful, artistic, frivolous",
+  "pos": "verb/adjective",
+  "necessity": 3,
+  "topics": [
+   "hobbies-and-outings"
+  ]
+ },
+ {
+  "id": "wei4",
+  "hanzi": "为",
+  "pinyin": "wèi",
+  "gloss": "for, for the sake of: {{word:wei4}}-{{word:shen2me}}, why (\"for what\")",
+  "pos": "preposition/coverb",
+  "necessity": 3,
+  "topics": [
+   "words-before-nouns"
+  ]
+ },
+ {
+  "id": "wei4dao",
+  "hanzi": "味道",
+  "pinyin": "wèidao",
+  "gloss": "taste, flavour; smell; one word, learned whole: its dào says nothing, as in {{word:zhi1dao4}}",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "tastes"
+  ]
+ },
+ {
+  "id": "wu4",
+  "hanzi": "物",
+  "pinyin": "wù",
+  "gloss": "thing, creature, in words: {{word:dong4}}-{{word:wu4}}, animal (\"moving creature\")",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "household-things"
+  ]
+ },
+ {
+  "id": "xiao4",
+  "hanzi": "笑",
+  "pinyin": "xiào",
+  "gloss": "to laugh, to smile",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "happy-feelings"
+  ]
+ },
+ {
+  "id": "xie4",
+  "hanzi": "谢",
+  "pinyin": "xiè",
+  "gloss": "to thank; doubled, {{word:xie4}}-xie is \"thank you\", and {{word:bu4}} {{word:yong4}} {{word:xie4}} is \"you are welcome\"",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "greetings-and-thanks"
+  ]
+ },
+ {
+  "id": "xin1",
+  "hanzi": "心",
+  "pinyin": "xīn",
+  "gloss": "heart, mind; {{word:kai1}}-{{word:xin1}}, \"happy\"; {{word:xiao3}}-{{word:xin1}}, \"careful\"; {{word:fang4}}-{{word:xin1}}, \"don't worry\"",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "inside-the-body"
+  ]
+ },
+ {
+  "id": "xue2",
+  "hanzi": "学",
+  "pinyin": "xué",
+  "gloss": "to learn, study; before a verb: learn to do it (e.g. {{word:wo3}} {{word:xue2}} {{word:xie3}}, \"I'm learning to write\")",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "studying-and-practising"
+  ]
+ },
+ {
+  "id": "yan3jing",
+  "hanzi": "眼睛",
+  "pinyin": "yǎnjing",
+  "gloss": "eye",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "head-and-face"
+  ]
+ },
+ {
+  "id": "yan2se4",
+  "hanzi": "颜色",
+  "pinyin": "yánsè",
+  "gloss": "color, pigment, tint frame",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "colours"
+  ]
+ },
+ {
+  "id": "yi1fu",
+  "hanzi": "衣服",
+  "pinyin": "yīfu",
+  "gloss": "clothing, cloth, fabric, textile, privacy layer",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "everyday-clothes"
+  ]
+ },
+ {
+  "id": "ying4",
+  "hanzi": "硬",
+  "pinyin": "yìng",
+  "gloss": "hard, stone-like; rock, stone, metal",
+  "pos": "adjective/noun",
+  "necessity": 3,
+  "topics": [
+   "hard-soft-heavy-light"
+  ]
+ },
+ {
+  "id": "you2",
+  "hanzi": "油",
+  "pinyin": "yóu",
+  "gloss": "oil, cooking oil, fat: {{word:zuo4}} {{word:fan4}} {{word:yong4}} {{word:you2}}, cooking uses oil",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "seasonings"
+  ]
+ },
+ {
+  "id": "you4",
+  "hanzi": "又",
+  "pinyin": "yòu",
+  "gloss": "again: it happens once more; goes before the verb (e.g. {{word:ta1}} {{word:you4}} {{word:chi1}} {{word:le}}, \"he ate again\")",
+  "pos": "adverb",
+  "necessity": 3,
+  "topics": [
+   "also-again-still-already"
+  ]
+ },
+ {
+  "id": "yuan2",
+  "hanzi": "圆",
+  "pinyin": "yuán",
+  "gloss": "round, circular, spherical; ball, circle, wheel, cycle",
+  "pos": "adjective/noun",
+  "necessity": 3,
+  "topics": [
+   "circles-squares-cubes"
+  ]
+ },
+ {
+  "id": "zao3",
+  "hanzi": "早",
+  "pinyin": "zǎo",
+  "gloss": "early; morning: {{word:zao3}}-{{light:shang4}}, morning; {{word:zao3}}-{{word:fan4}}, breakfast; {{word:hen3}} {{word:zao3}}, it's early",
+  "pos": "adjective",
+  "necessity": 3,
+  "topics": [
+   "times-of-day"
+  ]
+ },
+ {
+  "id": "zen3me",
+  "hanzi": "怎么",
+  "pinyin": "zěnme",
+  "gloss": "how",
+  "pos": "pronoun",
+  "necessity": 3,
+  "topics": [
+   "question-words"
+  ]
+ },
+ {
+  "id": "zhan4",
+  "hanzi": "站",
+  "pinyin": "zhàn",
+  "gloss": "to stand; {{word:zhan4}}-{{word:qi3}}-{{word:lai2}}, \"stand up\"",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "posture"
+  ]
+ },
+ {
+  "id": "zhao3",
+  "hanzi": "找",
+  "pinyin": "zhǎo",
+  "gloss": "to hunt, forage, search for, look for",
+  "pos": "verb",
+  "necessity": 3,
+  "topics": [
+   "seeing-and-looking"
+  ]
+ },
+ {
+  "id": "zhong4",
+  "hanzi": "重",
+  "pinyin": "zhòng",
+  "gloss": "heavy: {{word:hen3}} {{word:zhong4}}, very heavy; {{word:zhong4}}-{{word:yao4}}, important",
+  "pos": "adjective",
+  "necessity": 3,
+  "topics": [
+   "hard-soft-heavy-light"
+  ]
+ },
+ {
+  "id": "zi",
+  "hanzi": "子",
+  "pinyin": "zi",
+  "gloss": "a light ending that makes a thing word: {{word:fang2}}-{{light:zi}}, house; {{word:yang4}}-{{light:zi}}, the way something looks; {{word:ri4}}-{{light:zi}}, days, life",
+  "pos": "suffix",
+  "necessity": 3,
+  "topics": [
+   "particles"
+  ]
+ },
+ {
+  "id": "zi4",
+  "hanzi": "字",
+  "pinyin": "zì",
+  "gloss": "written character (hanzi): {{word:xie3}} {{word:zi4}}, write characters; {{word:ming2}}-{{light:zi4}}, name",
+  "pos": "noun",
+  "necessity": 3,
+  "topics": [
+   "words-and-characters"
+  ]
+ },
+ {
+  "id": "zui4",
+  "hanzi": "最",
+  "pinyin": "zuì",
+  "gloss": "most; before an adjective ({{word:zui4}} {{word:da4}}, \"biggest\"); {{word:zui4}}-{{word:hou4}}, \"last\"",
+  "pos": "adverb",
+  "necessity": 3,
+  "topics": [
+   "very-and-most"
+  ]
+ },
+ {
+  "id": "zuo3",
+  "hanzi": "左",
+  "pinyin": "zuǒ",
+  "gloss": "left: {{word:zuo3}}-{{word:bian1}}, the left side",
+  "pos": "noun/directional",
+  "necessity": 3,
+  "topics": [
+   "directions"
+  ]
+ },
+ {
+  "id": "ai4",
+  "hanzi": "爱",
+  "pinyin": "ài",
+  "gloss": "to love, have compassion for, show deep affection to",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "liking-loving-and-missing"
+  ]
+ },
+ {
+  "id": "ba1",
+  "hanzi": "八",
+  "pinyin": "bā",
+  "gloss": "eight",
+  "pos": "number",
+  "necessity": 4,
+  "topics": [
+   "number-words"
+  ]
+ },
+ {
+  "id": "ba4ba",
+  "hanzi": "爸爸",
+  "pinyin": "bàba",
+  "gloss": "dad: {{word:ba4ba}}-{{word:ma1ma}}, mom and dad, parents",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "parents-and-children"
+  ]
+ },
+ {
+  "id": "bao1",
+  "hanzi": "包",
+  "pinyin": "bāo",
+  "gloss": "bag; any container you carry things in: {{word:bao1}}-{{word:li3}}, in the bag; {{word:shu1}}-{{word:bao1}}, schoolbag; {{word:mian4}}-{{word:bao1}}, bread",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "household-things"
+  ]
+ },
+ {
+  "id": "bi3",
+  "hanzi": "比",
+  "pinyin": "bǐ",
+  "gloss": "comparison",
+  "pos": "preposition",
+  "necessity": 4,
+  "topics": [
+   "words-before-nouns"
+  ]
+ },
+ {
+  "id": "bian4",
+  "hanzi": "变",
+  "pinyin": "biàn",
+  "gloss": "to become, change into, transform; combined with ba to act as a causative verbal engine",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "becoming-and-turning-into"
+  ]
+ },
+ {
+  "id": "chang2",
+  "hanzi": "长",
+  "pinyin": "cháng",
+  "gloss": "long: {{word:hen3}} {{word:chang2}}, very long; {{word:chang2}}-{{word:de}} {{word:dong1xi}}, a stick; {{word:chang2}} {{word:shi2}}-{{word:jian1}}, a long time",
+  "pos": "adjective",
+  "necessity": 4,
+  "topics": [
+   "size"
+  ]
+ },
+ {
+  "id": "chi1",
+  "hanzi": "吃",
+  "pinyin": "chī",
+  "gloss": "to eat, consume, ingest; food, meal, edible substance",
+  "pos": "verb/noun",
+  "necessity": 4,
+  "topics": [
+   "eating-and-drinking"
+  ]
+ },
+ {
+  "id": "chu1",
+  "hanzi": "出",
+  "pinyin": "chū",
+  "gloss": "to go out, come out, exit; after a verb, says it comes out (e.g. {{word:chu1}}-{{word:qu4}}, \"go out\"; {{word:na2}}-{{word:chu1}}-{{word:lai2}}, \"take out\")",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "going-in-and-coming-out"
+  ]
+ },
+ {
+  "id": "ci4",
+  "hanzi": "次",
+  "pinyin": "cì",
+  "gloss": "time, occurrence: counts how often something happens (e.g. {{word:liang3}}-{{word:ci4}}, \"twice\"; {{word:hen3}} {{word:duo1}} {{word:ci4}}, \"many times\")",
+  "pos": "measure word",
+  "necessity": 4,
+  "topics": [
+   "times-rounds-and-minutes"
+  ]
+ },
+ {
+  "id": "cong2",
+  "hanzi": "从",
+  "pinyin": "cóng",
+  "gloss": "from",
+  "pos": "preposition",
+  "necessity": 4,
+  "topics": [
+   "words-before-nouns"
+  ]
+ },
+ {
+  "id": "dan4",
+  "hanzi": "但",
+  "pinyin": "dàn",
+  "gloss": "but; {{word:dan4}}-{{word:shi4}}, but",
+  "pos": "conjunction",
+  "necessity": 4,
+  "topics": [
+   "but-and-although"
+  ]
+ },
+ {
+  "id": "dong1xi",
+  "hanzi": "东西",
+  "pinyin": "dōngxi",
+  "gloss": "thing, things; one word, learned whole: its dōng and xī are not east and west",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "household-things"
+  ]
+ },
+ {
+  "id": "du4zi",
+  "hanzi": "肚子",
+  "pinyin": "dùzi",
+  "gloss": "belly, stomach: {{word:wo3}}-{{word:de}} {{word:du4zi}} {{word:hen3}} {{word:da4}}, I have a big belly",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "trunk-and-skin"
+  ]
+ },
+ {
+  "id": "er4",
+  "hanzi": "二",
+  "pinyin": "èr",
+  "gloss": "two, when counting aloud or naming a number (yī, èr, sān; èr-hào, \"number two\"; shí-èr, 12); before gè, two is liǎng",
+  "pos": "number",
+  "necessity": 4,
+  "topics": [
+   "number-words"
+  ]
+ },
+ {
+  "id": "fan4",
+  "hanzi": "饭",
+  "pinyin": "fàn",
+  "gloss": "meal; cooked rice: {{word:chi1}} {{word:fan4}}, eat (a meal); {{word:zuo4}} {{word:fan4}}, cook",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "breakfast-lunch-dinner"
+  ]
+ },
+ {
+  "id": "fang2",
+  "hanzi": "房",
+  "pinyin": "fáng",
+  "gloss": "house, room: {{word:fang2}}-{{word:jian1}}, a room; {{word:fang2}}-{{light:zi}}, a house",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "house-and-doors"
+  ]
+ },
+ {
+  "id": "fang1",
+  "hanzi": "方",
+  "pinyin": "fāng",
+  "gloss": "side, direction; way, method: {{word:di4}}-{{light:fang1}}, a place; {{word:fang1}}-{{word:fa3}}, a method",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "directions"
+  ]
+ },
+ {
+  "id": "fen1",
+  "hanzi": "分",
+  "pinyin": "fēn",
+  "gloss": "part, share; minute; to divide: {{word:bu4}}-{{light:fen1}}, a part; {{word:fen1}}-{{word:kai1}}, to separate",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "times-rounds-and-minutes"
+  ]
+ },
+ {
+  "id": "gan1jing4",
+  "hanzi": "干净",
+  "pinyin": "gānjìng",
+  "gloss": "clean: {{word:hen3}} {{word:gan1jing4}}, very clean; {{word:bu4}} {{word:gan1jing4}}, dirty; washing is {{word:yong4}} {{word:shui3}} {{word:rang4}} X {{word:gan1jing4}}",
+  "pos": "adjective",
+  "necessity": 4,
+  "topics": [
+   "cleaning"
+  ]
+ },
+ {
+  "id": "guo4",
+  "hanzi": "过",
+  "pinyin": "guò",
+  "gloss": "placed right after a verb to say you have done it at least once before (e.g. {{word:chi1}}-{{word:guo4}}, \"have eaten before\")",
+  "pos": "particle",
+  "necessity": 4,
+  "topics": [
+   "particles"
+  ]
+ },
+ {
+  "id": "hai2",
+  "hanzi": "还",
+  "pinyin": "hái",
+  "gloss": "still, also, yet: {{word:ta1}} {{word:hai2}} {{word:zai4}} {{word:jia1}}, he's still at home; {{word:hai2}}-{{word:shi4}}, or (in a question)",
+  "pos": "adverb",
+  "necessity": 4,
+  "topics": [
+   "also-again-still-already"
+  ]
+ },
+ {
+  "id": "hai2zi",
+  "hanzi": "孩子",
+  "pinyin": "háizi",
+  "gloss": "child: {{word:nan2}}-{{word:hai2zi}}, son; {{word:nv3}}-{{word:hai2zi}}, daughter",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "babies-and-children"
+  ]
+ },
+ {
+  "id": "he2",
+  "hanzi": "和",
+  "pinyin": "hé",
+  "gloss": "and; used strictly to join multiple nouns or subjects",
+  "pos": "conjunction",
+  "necessity": 4,
+  "topics": [
+   "and-or-and-also"
+  ]
+ },
+ {
+  "id": "hua4",
+  "hanzi": "话",
+  "pinyin": "huà",
+  "gloss": "words, speech, what is said: {{word:shuo1}} {{word:hua4}}, talk; {{word:dui4}}-{{word:hua4}}, a conversation",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "languages"
+  ]
+ },
+ {
+  "id": "huan4",
+  "hanzi": "换",
+  "pinyin": "huàn",
+  "gloss": "to swap, change one thing for another: {{word:huan4}} {{word:che1}}, change buses; {{word:huan4}} + person + verb, now that person does it: {{word:wo3}} {{word:bu4}} {{word:qu4}}, {{word:huan4}} {{word:ta1}} {{word:qu4}}, I won't go, he goes instead",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "mixing-passing-on-and-changing"
+  ]
+ },
+ {
+  "id": "hui2",
+  "hanzi": "回",
+  "pinyin": "huí",
+  "gloss": "to return, go back, come back; after a verb, says it goes back (e.g. {{word:hui2}} {{word:jia1}}, \"go home\"; {{word:hui2}}-{{word:lai2}}, \"come back\")",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "go-come-and-return"
+  ]
+ },
+ {
+  "id": "huo3",
+  "hanzi": "火",
+  "pinyin": "huǒ",
+  "gloss": "fire, cooking element, chemical heat source",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "fire-light-and-heat"
+  ]
+ },
+ {
+  "id": "ji4",
+  "hanzi": "记",
+  "pinyin": "jì",
+  "gloss": "to remember, keep in mind: {{word:ji4}}-{{light:de2}}, to remember; {{word:bu4}} {{word:ji4}}-{{light:de2}}, to have forgotten",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "remembering-and-forgetting"
+  ]
+ },
+ {
+  "id": "jia1",
+  "hanzi": "家",
+  "pinyin": "jiā",
+  "gloss": "home, house, family, household",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "housing"
+  ]
+ },
+ {
+  "id": "jian4",
+  "hanzi": "见",
+  "pinyin": "jiàn",
+  "gloss": "to see, meet: after a verb, says you caught it ({{word:kan4}}-{{word:jian4}}, see; {{word:ting1}}-{{word:jian4}}, hear); {{word:jian4}}-{{word:mian4}}, meet",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "seeing-and-looking"
+  ]
+ },
+ {
+  "id": "jiao3",
+  "hanzi": "脚",
+  "pinyin": "jiǎo",
+  "gloss": "foot, leg, organ of locomotion, bottom part",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "hands-and-feet"
+  ]
+ },
+ {
+  "id": "jie2",
+  "hanzi": "结",
+  "pinyin": "jié",
+  "gloss": "to tie, knot, bind together: {{word:ba3}} {{word:xian4}} {{word:jie2}}-{{word:hao3}}, tie the thread up; in {{word:jie2}}-{{word:guo3}}, the result",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "tying-twisting-and-shaking"
+  ]
+ },
+ {
+  "id": "jin4",
+  "hanzi": "进",
+  "pinyin": "jìn",
+  "gloss": "to enter, go in, come in; after a verb, says it goes in (e.g. {{word:jin4}}-{{word:lai2}}, \"come in\"; {{word:fang4}}-{{word:jin4}}-{{word:qu4}}, \"put in\")",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "going-in-and-coming-out"
+  ]
+ },
+ {
+  "id": "jin1",
+  "hanzi": "金",
+  "pinyin": "jīn",
+  "gloss": "money, cash, savings, wealth",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "money-and-cards"
+  ]
+ },
+ {
+  "id": "jiu3",
+  "hanzi": "九",
+  "pinyin": "jiǔ",
+  "gloss": "nine",
+  "pos": "number",
+  "necessity": 4,
+  "topics": [
+   "number-words"
+  ]
+ },
+ {
+  "id": "jue2",
+  "hanzi": "觉",
+  "pinyin": "jué",
+  "gloss": "to feel, sense: {{word:jue2}}-{{light:de2}}, to feel, think",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "smell-taste-touch-and-feeling"
+  ]
+ },
+ {
+  "id": "kai1shi3",
+  "hanzi": "开始",
+  "pinyin": "kāishǐ",
+  "gloss": "to begin, start, open; turn on; manage to",
+  "pos": "verb/auxiliary",
+  "necessity": 4,
+  "topics": [
+   "beginning-and-finishing"
+  ]
+ },
+ {
+  "id": "ke3neng2",
+  "hanzi": "可能",
+  "pinyin": "kěnéng",
+  "gloss": "maybe (before a verb); possible; a chance; one word, learned whole: its kě is not worth doing",
+  "pos": "adjective/noun/verb",
+  "necessity": 4,
+  "topics": [
+   "maybe-of-course-obviously"
+  ]
+ },
+ {
+  "id": "kou3",
+  "hanzi": "口",
+  "pinyin": "kǒu",
+  "gloss": "hole, opening, door, window, orifice",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "head-and-face"
+  ]
+ },
+ {
+  "id": "leng3",
+  "hanzi": "冷",
+  "pinyin": "lěng",
+  "gloss": "cold, cool, uncooked, raw",
+  "pos": "adjective",
+  "necessity": 4,
+  "topics": [
+   "hot-cold-and-warm"
+  ]
+ },
+ {
+  "id": "liang3",
+  "hanzi": "两",
+  "pinyin": "liǎng",
+  "gloss": "two; quantifies dual entities when coupled to the measure word (liang-ge)",
+  "pos": "number",
+  "necessity": 4,
+  "topics": [
+   "number-words"
+  ]
+ },
+ {
+  "id": "liao4",
+  "hanzi": "料",
+  "pinyin": "liào",
+  "gloss": "material, ingredients, the stuff something is made from: {{word:zuo4}} {{word:fan4}} {{word:yao4}} {{word:liao4}}, cooking needs ingredients",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "materials"
+  ]
+ },
+ {
+  "id": "ling2",
+  "hanzi": "零",
+  "pinyin": "líng",
+  "gloss": "zero; big numbers are read digit by digit: {{word:er4}}-{{word:ling2}}-{{word:ling2}}, 200; {{word:er4}}-{{word:ling2}}-{{word:er4}}-{{word:liu4}} {{word:nian2}}, the year 2026",
+  "pos": "number",
+  "necessity": 4,
+  "topics": [
+   "number-words"
+  ]
+ },
+ {
+  "id": "liu4",
+  "hanzi": "六",
+  "pinyin": "liù",
+  "gloss": "six",
+  "pos": "number",
+  "necessity": 4,
+  "topics": [
+   "number-words"
+  ]
+ },
+ {
+  "id": "ma1ma",
+  "hanzi": "妈妈",
+  "pinyin": "māma",
+  "gloss": "mom: {{word:ba4ba}}-{{word:ma1ma}}, mom and dad, parents",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "parents-and-children"
+  ]
+ },
+ {
+  "id": "men",
+  "hanzi": "们",
+  "pinyin": "men",
+  "gloss": "more than one person: after a pointer or a word for people, as in {{word:wo3}}-{{word:men}} (\"we\")",
+  "pos": "particle",
+  "necessity": 4,
+  "topics": [
+   "i-you-he-she"
+  ]
+ },
+ {
+  "id": "men2",
+  "hanzi": "门",
+  "pinyin": "mén",
+  "gloss": "door: {{word:kai1}} {{word:men2}}, open the door; {{word:men2}}-{{word:kou3}}, doorway; {{word:chu1}}-{{word:men2}}, go out",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "house-and-doors"
+  ]
+ },
+ {
+  "id": "na2",
+  "hanzi": "拿",
+  "pinyin": "ná",
+  "gloss": "to take, pick up, hold; take away (e.g. {{word:cong2}} {{word:qi1}} {{word:li3}}-{{word:mian4}} {{word:na2}} {{word:san1}}, \"take three from seven\")",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "taking-picking-up-and-using"
+  ]
+ },
+ {
+  "id": "nian2",
+  "hanzi": "年",
+  "pinyin": "nián",
+  "gloss": "year (e.g. {{word:san1}} {{word:nian2}}, \"three years\"; {{word:qu4}}-{{word:nian2}}, \"last year\"; {{word:ming2}}-{{word:nian2}}, \"next year\")",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "years-and-centuries"
+  ]
+ },
+ {
+  "id": "nv3",
+  "hanzi": "女",
+  "pinyin": "nǚ",
+  "gloss": "female, woman: {{word:nv3}}-{{word:ren2}}, a woman",
+  "pos": "adjective/noun",
+  "necessity": 4,
+  "topics": [
+   "men-and-women"
+  ]
+ },
+ {
+  "id": "pa4",
+  "hanzi": "怕",
+  "pinyin": "pà",
+  "gloss": "to fear, be afraid of; scared, frightened",
+  "pos": "verb/adjective",
+  "necessity": 4,
+  "topics": [
+   "worry-and-fear"
+  ]
+ },
+ {
+  "id": "pang2",
+  "hanzi": "旁",
+  "pinyin": "páng",
+  "gloss": "beside, by the side of: {{word:pang2}}-{{word:bian1}}, the side next to a thing",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "beside-and-around"
+  ]
+ },
+ {
+  "id": "qi1",
+  "hanzi": "七",
+  "pinyin": "qī",
+  "gloss": "seven",
+  "pos": "number",
+  "necessity": 4,
+  "topics": [
+   "number-words"
+  ]
+ },
+ {
+  "id": "rang4",
+  "hanzi": "让",
+  "pinyin": "ràng",
+  "gloss": "to let, allow; to make (someone do or feel something): {{word:rang4}} {{word:ta1}} {{word:jin4}}-{{word:lai2}}, let him in; {{word:rang4}} {{word:wo3}} {{word:kan4}}-kan, let me see",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "letting-and-leading"
+  ]
+ },
+ {
+  "id": "re4",
+  "hanzi": "热",
+  "pinyin": "rè",
+  "gloss": "hot, warm, cooked, chemically energetic",
+  "pos": "adjective",
+  "necessity": 4,
+  "topics": [
+   "hot-cold-and-warm"
+  ]
+ },
+ {
+  "id": "ri4",
+  "hanzi": "日",
+  "pinyin": "rì",
+  "gloss": "sun, radiant light source, brightness, glow",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "sky-and-space"
+  ]
+ },
+ {
+  "id": "san1",
+  "hanzi": "三",
+  "pinyin": "sān",
+  "gloss": "three",
+  "pos": "number",
+  "necessity": 4,
+  "topics": [
+   "number-words"
+  ]
+ },
+ {
+  "id": "shen1ti3",
+  "hanzi": "身体",
+  "pinyin": "shēntǐ",
+  "gloss": "body, physical torso, physical state",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "trunk-and-skin"
+  ]
+ },
+ {
+  "id": "shi2",
+  "hanzi": "十",
+  "pinyin": "shí",
+  "gloss": "ten",
+  "pos": "number",
+  "necessity": 4,
+  "topics": [
+   "number-words"
+  ]
+ },
+ {
+  "id": "shou3",
+  "hanzi": "手",
+  "pinyin": "shǒu",
+  "gloss": "hand, arm, tactile organ",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "hands-and-feet"
+  ]
+ },
+ {
+  "id": "shu4",
+  "hanzi": "数",
+  "pinyin": "shù",
+  "gloss": "number, amount, count: {{word:ren2}}-{{word:de}} {{word:shu4}}, the number of people; {{word:hao3}}-{{word:huai4}}-{{word:de}} {{word:shu4}}, a score",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "number-words"
+  ]
+ },
+ {
+  "id": "shu1",
+  "hanzi": "书",
+  "pinyin": "shū",
+  "gloss": "book: {{word:kan4}} {{word:shu1}}, read; {{word:xie3}} {{word:shu1}}, write a book",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "books-and-paper"
+  ]
+ },
+ {
+  "id": "shui3",
+  "hanzi": "水",
+  "pinyin": "shuǐ",
+  "gloss": "water, liquid, fluid, wet substance, beverage",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "drinks"
+  ]
+ },
+ {
+  "id": "si4",
+  "hanzi": "四",
+  "pinyin": "sì",
+  "gloss": "four",
+  "pos": "number",
+  "necessity": 4,
+  "topics": [
+   "number-words"
+  ]
+ },
+ {
+  "id": "tian1",
+  "hanzi": "天",
+  "pinyin": "tiān",
+  "gloss": "day; the sky (e.g. {{word:san1}} {{word:tian1}}, \"three days\"; {{word:ming2}}-{{word:tian1}}, \"tomorrow\"; {{word:tian1}}-{{word:qi4}}, \"weather\")",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "days-and-dates"
+  ]
+ },
+ {
+  "id": "tong4",
+  "hanzi": "痛",
+  "pinyin": "tòng",
+  "gloss": "pain, painful, to hurt: {{word:wo3}}-{{word:de}} {{word:tou2}} {{word:hen3}} {{word:tong4}}, my head hurts",
+  "pos": "adjective",
+  "necessity": 4,
+  "topics": [
+   "pain-and-feeling-unwell"
+  ]
+ },
+ {
+  "id": "tou2",
+  "hanzi": "头",
+  "pinyin": "tóu",
+  "gloss": "head, mind, internal regulatory director",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "head-and-face"
+  ]
+ },
+ {
+  "id": "wai4",
+  "hanzi": "外",
+  "pinyin": "wài",
+  "gloss": "away, outside",
+  "pos": "verb/adjective",
+  "necessity": 4,
+  "topics": [
+   "inside-and-outside"
+  ]
+ },
+ {
+  "id": "wan2",
+  "hanzi": "完",
+  "pinyin": "wán",
+  "gloss": "finish, be done, run out; binds directly after a verb via a hyphen to mark a resultative completion (chī-wán, \"finish eating\")",
+  "pos": "verb complement",
+  "necessity": 4,
+  "topics": [
+   "beginning-and-finishing"
+  ]
+ },
+ {
+  "id": "wen4",
+  "hanzi": "问",
+  "pinyin": "wèn",
+  "gloss": "to ask, inquire, question",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "asking-and-answering"
+  ]
+ },
+ {
+  "id": "wu3",
+  "hanzi": "五",
+  "pinyin": "wǔ",
+  "gloss": "five",
+  "pos": "number",
+  "necessity": 4,
+  "topics": [
+   "number-words"
+  ]
+ },
+ {
+  "id": "xie3",
+  "hanzi": "写",
+  "pinyin": "xiě",
+  "gloss": "to write, draw, represent with marks",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "writing-things-down"
+  ]
+ },
+ {
+  "id": "xie1",
+  "hanzi": "些",
+  "pinyin": "xiē",
+  "gloss": "some, a few (several of them): {{word:zhe4}}-{{word:xie1}}, these; {{word:na4}}-{{word:xie1}}, those; {{word:yi1}}-{{word:xie1}}, some",
+  "pos": "measure word",
+  "necessity": 4,
+  "topics": [
+   "many-and-few"
+  ]
+ },
+ {
+  "id": "ya2",
+  "hanzi": "牙",
+  "pinyin": "yá",
+  "gloss": "tooth, teeth: {{word:wo3}}-{{word:de}} {{word:ya2}} {{word:hen3}} {{word:bai2}}, my teeth are white",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "head-and-face"
+  ]
+ },
+ {
+  "id": "yang4",
+  "hanzi": "样",
+  "pinyin": "yàng",
+  "gloss": "look, way, kind: {{word:yi1}}-{{word:yang4}}, the same (\"one look\"); {{word:zhe4}}-{{word:yang4}}, like this; {{word:zen3me}}-{{word:yang4}}, how",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "totals-and-parts"
+  ]
+ },
+ {
+  "id": "ye3",
+  "hanzi": "也",
+  "pinyin": "yě",
+  "gloss": "also, too, additionally; placed directly before verbs to structure compound actions",
+  "pos": "adverb",
+  "necessity": 4,
+  "topics": [
+   "also-again-still-already"
+  ]
+ },
+ {
+  "id": "yi4qi3",
+  "hanzi": "一起",
+  "pinyin": "yìqǐ",
+  "gloss": "together; one word, learned whole: its qǐ is not rise",
+  "pos": "adverb/noun",
+  "necessity": 4,
+  "topics": [
+   "together-and-cooperating"
+  ]
+ },
+ {
+  "id": "yue4",
+  "hanzi": "月",
+  "pinyin": "yuè",
+  "gloss": "moon, night sky object, star",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "sky-and-space"
+  ]
+ },
+ {
+  "id": "zhi3",
+  "hanzi": "只",
+  "pinyin": "zhǐ",
+  "gloss": "only, just: before the verb ({{word:wo3}} {{word:zhi3}} {{word:yao4}} {{word:shui3}}, I only want water); {{word:zhi3}}-{{word:you3}}, only",
+  "pos": "adverb",
+  "necessity": 4,
+  "topics": [
+   "only-even-and-more"
+  ]
+ },
+ {
+  "id": "zhi2wu4",
+  "hanzi": "植物",
+  "pinyin": "zhíwù",
+  "gloss": "plant, vegetation, herb, leaf",
+  "pos": "noun",
+  "necessity": 4,
+  "topics": [
+   "trees-and-flowers"
+  ]
+ },
+ {
+  "id": "zou3",
+  "hanzi": "走",
+  "pinyin": "zǒu",
+  "gloss": "to walk; to leave, go away: {{word:wo3}} {{word:zou3}} {{word:le}}, I'm off; {{word:zou3}}-{{word:lu4}}, walk",
+  "pos": "verb",
+  "necessity": 4,
+  "topics": [
+   "walking-and-running"
+  ]
+ },
+ {
+  "id": "bu4",
+  "hanzi": "不",
+  "pinyin": "bù",
+  "gloss": "not, no; used for standard negation of verbs and adjectives, except for you",
+  "pos": "particle",
+  "necessity": 5,
+  "topics": [
+   "no-and-not"
+  ]
+ },
+ {
+  "id": "da4",
+  "hanzi": "大",
+  "pinyin": "dà",
+  "gloss": "big, heavy, large, long, important, adult",
+  "pos": "adjective",
+  "necessity": 5,
+  "topics": [
+   "size"
+  ]
+ },
+ {
+  "id": "dao4",
+  "hanzi": "到",
+  "pinyin": "dào",
+  "gloss": "to arrive, reach, go to; to (a place); after a verb, marks reaching the goal (e.g. {{word:ting1}}-{{word:dao4}}, \"hear\")",
+  "pos": "verb/directional",
+  "necessity": 5,
+  "topics": [
+   "arriving-and-reaching"
+  ]
+ },
+ {
+  "id": "de",
+  "hanzi": "的",
+  "pinyin": "de",
+  "gloss": "possessive marker, structural adjectival particle; used to bind modifiers and multi-word description structures onto target nouns",
+  "pos": "particle",
+  "necessity": 5,
+  "topics": [
+   "particles"
+  ]
+ },
+ {
+  "id": "dong4",
+  "hanzi": "动",
+  "pinyin": "dòng",
+  "gloss": "to move; to stir, to budge",
+  "pos": "verb",
+  "necessity": 5,
+  "topics": [
+   "walking-and-running"
+  ]
+ },
+ {
+  "id": "dou1",
+  "hanzi": "都",
+  "pinyin": "dōu",
+  "gloss": "all, both, every one of them; goes before the verb, after the people or things it covers (e.g. {{word:wo3}}-{{word:men}} {{word:dou1}} {{word:chi1}}, \"we all eat\"). {{word:shen2me}}-{{word:dou1}} means everything",
+  "pos": "adverb",
+  "necessity": 5,
+  "topics": [
+   "all-and-every"
+  ]
+ },
+ {
+  "id": "duo1",
+  "hanzi": "多",
+  "pinyin": "duō",
+  "gloss": "many, a lot, much, several, very, abundant; used contextually to signify quantities greater than two",
+  "pos": "adjective",
+  "necessity": 5,
+  "topics": [
+   "many-and-few"
+  ]
+ },
+ {
+  "id": "fa1",
+  "hanzi": "发",
+  "pinyin": "fā",
+  "gloss": "to send out, give off; to start (e.g. {{word:fa1}}-{{word:sheng1}}, \"happen\"; {{word:chu1}}-{{word:fa1}}, \"set out\")",
+  "pos": "verb",
+  "necessity": 5,
+  "topics": [
+   "sending-and-delivering"
+  ]
+ },
+ {
+  "id": "fu4jin4",
+  "hanzi": "附近",
+  "pinyin": "fùjìn",
+  "gloss": "nearby, the area near something; a place word like {{word:pang2}}-{{word:bian1}}: {{word:zai4}} {{word:fu4jin4}}, \"nearby\", or {{word:zai4}} {{word:jia1}} {{word:fu4jin4}}, \"near home\" (not {{word:hen3}} {{word:fu4jin4}})",
+  "pos": "noun",
+  "necessity": 5,
+  "topics": [
+   "beside-and-around"
+  ]
+ },
+ {
+  "id": "ge4",
+  "hanzi": "个",
+  "pinyin": "gè",
+  "gloss": "universal classifier; mandatory interface between numbers/demonstratives and nouns",
+  "pos": "measure word",
+  "necessity": 5,
+  "topics": [
+   "ge-and-general-counting-words"
+  ]
+ },
+ {
+  "id": "gei3",
+  "hanzi": "给",
+  "pinyin": "gěi",
+  "gloss": "to give, send, emit, provide; to, for, from the perspective of",
+  "pos": "verb/coverb",
+  "necessity": 5,
+  "topics": [
+   "giving-and-gifts"
+  ]
+ },
+ {
+  "id": "hao3",
+  "hanzi": "好",
+  "pinyin": "hǎo",
+  "gloss": "good, positive, useful, friendly, peaceful, simple",
+  "pos": "adjective",
+  "necessity": 5,
+  "topics": [
+   "good-bad-and-okay"
+  ]
+ },
+ {
+  "id": "hen3",
+  "hanzi": "很",
+  "pinyin": "hěn",
+  "gloss": "very, highly, intensely; syntactic structural anchor required before isolated adjectives in predicates",
+  "pos": "adverb",
+  "necessity": 5,
+  "topics": [
+   "very-and-most"
+  ]
+ },
+ {
+  "id": "hou4",
+  "hanzi": "后",
+  "pinyin": "hòu",
+  "gloss": "behind, after, back; composes with other roots via a hyphen (e.g. {{word:hou4}}-{{word:mian4}})",
+  "pos": "noun/directional",
+  "necessity": 5,
+  "topics": [
+   "front-and-back"
+  ]
+ },
+ {
+  "id": "huai4",
+  "hanzi": "坏",
+  "pinyin": "huài",
+  "gloss": "bad, negative, broken, damaged, non-essential",
+  "pos": "adjective/verb",
+  "necessity": 5,
+  "topics": [
+   "good-bad-and-okay"
+  ]
+ },
+ {
+  "id": "huo2",
+  "hanzi": "活",
+  "pinyin": "huó",
+  "gloss": "to live, be alive; alive, living; life. The opposite of {{word:si3}}",
+  "pos": "verb/adjective",
+  "necessity": 5,
+  "topics": [
+   "birth-and-death"
+  ]
+ },
+ {
+  "id": "kan4",
+  "hanzi": "看",
+  "pinyin": "kàn",
+  "gloss": "to look at, see, examine, observe, read, watch",
+  "pos": "verb",
+  "necessity": 5,
+  "topics": [
+   "seeing-and-looking"
+  ]
+ },
+ {
+  "id": "lai2",
+  "hanzi": "来",
+  "pinyin": "lái",
+  "gloss": "to come, arrive, happen; {{word:wo3}} {{word:lai2}} + verb, \"let me do it\"",
+  "pos": "verb",
+  "necessity": 5,
+  "topics": [
+   "go-come-and-return"
+  ]
+ },
+ {
+  "id": "le",
+  "hanzi": "了",
+  "pinyin": "le",
+  "gloss": "perfective aspect marker, completed change of state",
+  "pos": "particle",
+  "necessity": 5,
+  "topics": [
+   "particles"
+  ]
+ },
+ {
+  "id": "li3",
+  "hanzi": "里",
+  "pinyin": "lǐ",
+  "gloss": "inside, within; composes with other roots via a hyphen (e.g. {{word:li3}}-{{word:mian4}})",
+  "pos": "noun/directional",
+  "necessity": 5,
+  "topics": [
+   "inside-and-outside"
+  ]
+ },
+ {
+  "id": "ma",
+  "hanzi": "吗",
+  "pinyin": "ma",
+  "gloss": "final interrogative yes-or-no question marker",
+  "pos": "particle",
+  "necessity": 5,
+  "topics": [
+   "particles"
+  ]
+ },
+ {
+  "id": "mei2",
+  "hanzi": "没",
+  "pinyin": "méi",
+  "gloss": "negative particle used exclusively to negate the verb you (to form meiyou)",
+  "pos": "particle",
+  "necessity": 5,
+  "topics": [
+   "no-and-not"
+  ]
+ },
+ {
+  "id": "na4",
+  "hanzi": "那",
+  "pinyin": "nà",
+  "gloss": "that, those; syntactically binds as na-ge",
+  "pos": "pronoun/adjective",
+  "necessity": 5,
+  "topics": [
+   "this-that-such"
+  ]
+ },
+ {
+  "id": "neng2",
+  "hanzi": "能",
+  "pinyin": "néng",
+  "gloss": "to be able to, be allowed to, can, may, possible",
+  "pos": "auxiliary",
+  "necessity": 5,
+  "topics": [
+   "helping-words"
+  ]
+ },
+ {
+  "id": "ni3",
+  "hanzi": "你",
+  "pinyin": "nǐ",
+  "gloss": "you",
+  "pos": "pronoun",
+  "necessity": 5,
+  "topics": [
+   "i-you-he-she"
+  ]
+ },
+ {
+  "id": "qian2",
+  "hanzi": "前",
+  "pinyin": "qián",
+  "gloss": "front, face, foremost area, chest",
+  "pos": "noun",
+  "necessity": 5,
+  "topics": [
+   "front-and-back"
+  ]
+ },
+ {
+  "id": "qu4",
+  "hanzi": "去",
+  "pinyin": "qù",
+  "gloss": "to go, move toward, travel away",
+  "pos": "verb",
+  "necessity": 5,
+  "topics": [
+   "go-come-and-return"
+  ]
+ },
+ {
+  "id": "ren2",
+  "hanzi": "人",
+  "pinyin": "rén",
+  "gloss": "human being, person, somebody",
+  "pos": "noun",
+  "necessity": 5,
+  "topics": [
+   "men-and-women"
+  ]
+ },
+ {
+  "id": "ru2guo3",
+  "hanzi": "如果",
+  "pinyin": "rúguǒ",
+  "gloss": "if; it starts the if-part ({{word:ru2guo3}} {{word:ni3}} {{word:lai2}}, …, \"if you come, …\")",
+  "pos": "conjunction",
+  "necessity": 5,
+  "topics": [
+   "if-unless-and-even-if"
+  ]
+ },
+ {
+  "id": "shang4",
+  "hanzi": "上",
+  "pinyin": "shàng",
+  "gloss": "up, above, on; composes with other roots via a hyphen (e.g. {{word:shang4}}-{{word:lai2}}, {{word:shang4}}-{{word:mian4}})",
+  "pos": "noun/directional",
+  "necessity": 5,
+  "topics": [
+   "above-and-below"
+  ]
+ },
+ {
+  "id": "shao3",
+  "hanzi": "少",
+  "pinyin": "shǎo",
+  "gloss": "few, little, not much; the opposite of {{word:duo1}}",
+  "pos": "adjective",
+  "necessity": 5,
+  "topics": [
+   "many-and-few"
+  ]
+ },
+ {
+  "id": "shei2",
+  "hanzi": "谁",
+  "pinyin": "shéi",
+  "gloss": "who: it stays where the person would be ({{word:ta1}} {{word:shi4}} {{word:shei2}}? who is he?)",
+  "pos": "pronoun",
+  "necessity": 5,
+  "topics": [
+   "question-words"
+  ]
+ },
+ {
+  "id": "shen2me",
+  "hanzi": "什么",
+  "pinyin": "shénme",
+  "gloss": "what? which?; retains position without altering Chinese SVO statement geometry",
+  "pos": "pronoun/particle",
+  "necessity": 5,
+  "topics": [
+   "question-words"
+  ]
+ },
+ {
+  "id": "shi4",
+  "hanzi": "是",
+  "pinyin": "shì",
+  "gloss": "to be, copula link between subjects and identity predicates",
+  "pos": "verb",
+  "necessity": 5,
+  "topics": [
+   "helping-words"
+  ]
+ },
+ {
+  "id": "shuo1",
+  "hanzi": "说",
+  "pinyin": "shuō",
+  "gloss": "to communicate, say, speak, talk, use language; language, speech",
+  "pos": "verb/noun",
+  "necessity": 5,
+  "topics": [
+   "saying-and-calling"
+  ]
+ },
+ {
+  "id": "si3",
+  "hanzi": "死",
+  "pinyin": "sǐ",
+  "gloss": "to die; dead, dying",
+  "pos": "verb/adjective",
+  "necessity": 5,
+  "topics": [
+   "birth-and-death"
+  ]
+ },
+ {
+  "id": "ta1",
+  "hanzi": "他",
+  "pinyin": "tā",
+  "gloss": "he, she, it, they, them; syntactically genderless and number-fluid",
+  "pos": "pronoun",
+  "necessity": 5,
+  "topics": [
+   "i-you-he-she"
+  ]
+ },
+ {
+  "id": "ting1",
+  "hanzi": "听",
+  "pinyin": "tīng",
+  "gloss": "to hear, listen, pay attention to, obey",
+  "pos": "verb",
+  "necessity": 5,
+  "topics": [
+   "hearing-and-sounds"
+  ]
+ },
+ {
+  "id": "wo3",
+  "hanzi": "我",
+  "pinyin": "wǒ",
+  "gloss": "I, me, we, us",
+  "pos": "pronoun",
+  "necessity": 5,
+  "topics": [
+   "i-you-he-she"
+  ]
+ },
+ {
+  "id": "xia4",
+  "hanzi": "下",
+  "pinyin": "xià",
+  "gloss": "down, below, under; composes with other roots via a hyphen (e.g. {{word:xia4}}-{{word:lai2}}, {{word:xia4}}-{{word:mian4}})",
+  "pos": "noun/directional",
+  "necessity": 5,
+  "topics": [
+   "above-and-below"
+  ]
+ },
+ {
+  "id": "xiang3",
+  "hanzi": "想",
+  "pinyin": "xiǎng",
+  "gloss": "to think; to want to, would like to (before a verb: {{word:wo3}} {{word:xiang3}} {{word:chi1}} {{word:fan4}}, I'd like to eat); to miss",
+  "pos": "verb",
+  "necessity": 5,
+  "topics": [
+   "thinking-and-researching"
+  ]
+ },
+ {
+  "id": "xiao3",
+  "hanzi": "小",
+  "pinyin": "xiǎo",
+  "gloss": "little, small, short, few, young, a bit",
+  "pos": "adjective",
+  "necessity": 5,
+  "topics": [
+   "size"
+  ]
+ },
+ {
+  "id": "yao4",
+  "hanzi": "要",
+  "pinyin": "yào",
+  "gloss": "to want, need, require, must, should",
+  "pos": "auxiliary/verb",
+  "necessity": 5,
+  "topics": [
+   "wanting-needing-and-should"
+  ]
+ },
+ {
+  "id": "yi1",
+  "hanzi": "一",
+  "pinyin": "yī",
+  "gloss": "one, unique, united",
+  "pos": "number",
+  "necessity": 5,
+  "topics": [
+   "number-words"
+  ]
+ },
+ {
+  "id": "yin1wei4",
+  "hanzi": "因为",
+  "pinyin": "yīnwèi",
+  "gloss": "because, because of",
+  "pos": "conjunction/coverb",
+  "necessity": 5,
+  "topics": [
+   "because-and-so"
+  ]
+ },
+ {
+  "id": "yong4",
+  "hanzi": "用",
+  "pinyin": "yòng",
+  "gloss": "to use, utilize; with, by means of",
+  "pos": "verb/coverb",
+  "necessity": 5,
+  "topics": [
+   "taking-picking-up-and-using"
+  ]
+ },
+ {
+  "id": "you3",
+  "hanzi": "有",
+  "pinyin": "yǒu",
+  "gloss": "to have, contain, carry, hold, exist, there is; must be negated with mei, never bu",
+  "pos": "verb",
+  "necessity": 5,
+  "topics": [
+   "helping-words"
+  ]
+ },
+ {
+  "id": "yuan3",
+  "hanzi": "远",
+  "pinyin": "yuǎn",
+  "gloss": "far, distant",
+  "pos": "adjective",
+  "necessity": 5,
+  "topics": [
+   "near-far-and-distance"
+  ]
+ },
+ {
+  "id": "zai4",
+  "hanzi": "在",
+  "pinyin": "zài",
+  "gloss": "to exist at, be located at, present in a room",
+  "pos": "verb/coverb",
+  "necessity": 5,
+  "topics": [
+   "words-before-nouns"
+  ]
+ },
+ {
+  "id": "zhe4",
+  "hanzi": "这",
+  "pinyin": "zhè",
+  "gloss": "this, these; syntactically binds as zhe-ge",
+  "pos": "pronoun/adjective",
+  "necessity": 5,
+  "topics": [
+   "this-that-such"
+  ]
+ },
+ {
+  "id": "zhi1dao4",
+  "hanzi": "知道",
+  "pinyin": "zhīdào",
+  "gloss": "to know, be wise about, possess information; know how to",
+  "pos": "verb/auxiliary",
+  "necessity": 5,
+  "topics": [
+   "knowing-and-grasping"
+  ]
+ },
+ {
+  "id": "zhong3",
+  "hanzi": "种",
+  "pinyin": "zhǒng",
+  "gloss": "kind, type, sort; after {{word:zhe4}} or {{word:na4}}, like {{word:ge4}} (e.g. {{word:zhe4}}-{{word:zhong3}} {{word:zhi2wu4}}, \"this kind of plant\")",
+  "pos": "noun/measure word",
+  "necessity": 5,
+  "topics": [
+   "kinds-sets-and-groups"
+  ]
+ },
+ {
+  "id": "zuo4",
+  "hanzi": "做",
+  "pinyin": "zuò",
+  "gloss": "to do, make: {{word:zuo4}}-{{word:hao3}}, do well, finish; {{word:zuo4}} {{word:dong1xi}}, make things",
+  "pos": "verb",
+  "necessity": 5,
+  "topics": [
+   "doing-and-carrying-out"
+  ]
+ }
+]
