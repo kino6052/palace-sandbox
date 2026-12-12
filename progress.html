@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8"><title>rooms</title>
+<style>
+ body{margin:0;background:#0d1218;color:#dbe4ee;font:14px/1.4 system-ui}
+ .wrap{max-width:760px;margin:40px auto;padding:0 20px}
+ h1{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:#7fa6c8;margin:0 0 18px}
+ .bar{height:10px;background:#1b2733;border-radius:5px;overflow:hidden;margin-bottom:8px}
+ .bar i{display:block;height:100%;background:#3f9de0;width:0;transition:width .4s}
+ #n{color:#6f8299;margin-bottom:18px}
+ ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+ li{display:flex;justify-content:space-between;border-bottom:1px solid #17222d;padding:2px 0}
+ .ok{color:#7fd6a2}.no{color:#42597000}.dl{color:#e0b04a}
+ #feed{position:fixed;left:0;right:0;bottom:0;background:#0a0f14;border-top:1px solid #1b2733;
+       padding:8px 20px;font:12px ui-monospace,monospace;color:#7f93a8;white-space:pre;height:70px;overflow:hidden}
+</style>
+<div class="wrap"><h1>Rooms</h1><div class="bar"><i id="f"></i></div><div id="n">loading…</div><ul id="l"></ul></div>
+<div id="feed"></div>
+<script>
+const ids = ["abandoned_bakery","abandoned_games_room_01","abandoned_workshop","bank_vault","boiler_room","castle_zavelstein_cellar","cave_wall","chapel_day","afrikaans_church_interior","childrens_hospital","whale_skeleton","theater_01","ushaka_sea_world_aquarium","aircraft_workshop_01","bell_tower","billiard_hall","auto_service","subway_entrance","tv_studio","yoga_room","wrestling_gym","carpentry_shop_01","warm_restaurant","ballroom"];
+async function tick(){
+  try{
+    const s = await (await fetch('panos/status.json?'+Date.now())).json();
+    document.getElementById('f').style.width = (s.done/s.total*100).toFixed(0)+'%';
+    document.getElementById('n').textContent = s.done+' / '+s.total+' ready · '+s.mb+' MB downloaded · '+s.elapsed+'s';
+    document.getElementById('l').innerHTML = ids.map(id=>{
+      const st = s.rooms[id] || 'queued';
+      return `<li><span>${id.replace(/_/g,' ')}</span><span class="${st.split(' ')[0]}">${st}</span></li>`;
+    }).join('');
+    document.getElementById('feed').textContent = (s.log||[]).slice(-4).join('\\n');
+  }catch(e){ document.getElementById('n').textContent = 'waiting for status.json…'; }
+}
+tick(); setInterval(tick, 1000);
+</script>

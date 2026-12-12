@@ -25,4 +25,12 @@ top 0 90
 bottom 0 -90
 FACES
 
+# The cube adapter reads a top/bottom face 180 degrees from how v360 writes it,
+# so bake the turn into the files and keep the viewer free of any rotation.
+for f in top bottom; do
+  ffmpeg -y -loglevel error -i "$OUT/$f.jpg" -vf "vflip,hflip" -frames:v 1 -q:v 3 "$OUT/$f.rot.jpg"
+  mv "$OUT/$f.rot.jpg" "$OUT/$f.jpg"
+done
+touch "$OUT/.rot180"
+
 echo "done"
