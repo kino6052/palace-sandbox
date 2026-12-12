@@ -1,0 +1,82 @@
+[
+  {
+    "id": "atrium",
+    "name": "Chamber",
+    "cube": {
+      "front": "panos/atrium/back.jpg",
+      "back": "panos/atrium/front.jpg",
+      "left": "panos/atrium/right.jpg",
+      "right": "panos/atrium/left.jpg",
+      "top": "panos/atrium/top.jpg",
+      "bottom": "panos/atrium/bottom.jpg"
+    },
+    "markers": [
+      {
+        "id": "m-door",
+        "kind": "link",
+        "label": "to the hall",
+        "to": "hall",
+        "yaw": 0,
+        "pitch": -3
+      },
+      {
+        "id": "m-cube",
+        "kind": "object",
+        "label": "the memory cube",
+        "note": "what this room holds",
+        "yaw": 24,
+        "pitch": -4,
+        "sprite": "sprites/box-blue.png"
+      },
+      {
+        "id": "m-plinth",
+        "kind": "object",
+        "label": "green plinth",
+        "note": "",
+        "yaw": 22,
+        "pitch": -20,
+        "sprite": "sprites/box-green.png"
+      },
+      {
+        "id": "m-dog",
+        "kind": "object",
+        "label": "the orange puppy",
+        "note": "first thing to remember",
+        "yaw": -18,
+        "pitch": -18,
+        "sprite": "sprites/dog-orange.png"
+      }
+    ]
+  },
+  {
+    "id": "hall",
+    "name": "Hall",
+    "cube": {
+      "front": "panos/hall/front.jpg",
+      "right": "panos/hall/right.jpg",
+      "back": "panos/hall/back.jpg",
+      "left": "panos/hall/left.jpg",
+      "top": "panos/hall/top.jpg",
+      "bottom": "panos/hall/bottom.jpg"
+    },
+    "markers": [
+      {
+        "id": "m-back",
+        "kind": "link",
+        "label": "back to the atrium",
+        "to": "atrium",
+        "yaw": 180,
+        "pitch": 0
+      },
+      {
+        "id": "m-3",
+        "kind": "object",
+        "label": "third thing",
+        "note": "",
+        "yaw": 0,
+        "pitch": -15,
+        "sprite": "sprites/box-blue.png"
+      }
+    ]
+  }
+]

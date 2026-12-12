@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palace sandbox</title>
+<link rel="stylesheet" href="vendor/psv/core.css">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 13px/1.4 system-ui, sans-serif; background: #0b0f14; color: #dbe4ee; }
+  #app { display: flex; height: 100vh; }
+  #stage { position: relative; flex: 1; min-width: 0; }
+  #viewer { position: absolute; inset: 0; }
+  #overlay { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+  .spot { position: absolute; left: 0; top: 0; pointer-events: auto; cursor: pointer;
+          display: flex; flex-direction: column; align-items: center; gap: 2px; }
+  .spot.sel .obj, .spot.sel .door { outline: 2px solid #7fc0ee; outline-offset: 3px; }
+  .obj { width: 96px; height: 96px; display: grid; place-items: center; font: 700 26px system-ui;
+         color: #d8f5e4; background: #2f6f4f; border: 2px solid #63c08a; border-radius: 10px; }
+  .obj img { width: 120px; height: 120px; object-fit: contain; filter: drop-shadow(0 3px 6px #000a); }
+  .obj:has(img) { width: 120px; height: 120px; background: none; border: 0; border-radius: 0; }
+  .door { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%;
+          background: #2a5f86cc; border: 2px solid #7fc0ee; color: #eaf6ff; font-size: 22px;
+          box-shadow: 0 0 12px #7fc0ee55; }
+  .cap { font-size: 11px; color: #e8f1fb; text-shadow: 0 1px 3px #000; max-width: 120px; text-align: center; }
+  #side { width: 320px; flex: none; display: flex; flex-direction: column; gap: 10px;
+          padding: 10px; overflow: auto; border-left: 1px solid #1e2937; }
+  h1 { font-size: 13px; margin: 0; letter-spacing: .08em; text-transform: uppercase; color: #8aa0b8; }
+  .row { display: flex; gap: 6px; flex-wrap: wrap; }
+  button { background: #16202c; color: #dbe4ee; border: 1px solid #2a3a4d; border-radius: 5px;
+           padding: 4px 8px; cursor: pointer; font: inherit; }
+  button.on { background: #24506e; border-color: #3f7fa8; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { padding: 3px 6px; border-radius: 4px; cursor: pointer; }
+  li:hover { background: #16202c; }
+  li.sel { background: #24506e; }
+  label { display: block; color: #8aa0b8; margin: 6px 0 2px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+  input, select, textarea { width: 100%; background: #101923; color: #dbe4ee; border: 1px solid #2a3a4d;
+           border-radius: 4px; padding: 4px 6px; font: inherit; }
+  #status { color: #6f8299; font-size: 11px; }
+  .mk { display: flex; flex-direction: column; align-items: center; gap: 2px; cursor: pointer; user-select: none; }
+  .mk img, .mk .ph { width: 96px; height: 96px; object-fit: contain;
+        filter: drop-shadow(0 2px 6px #000a); }
+  .mk .ph { display: grid; place-items: center; border-radius: 12px; background: #2f6f4f;
+        border: 2px solid #63c08a; font-size: 28px; font-weight: 700; color: #c9f3d8; }
+  .mk span { font-size: 11px; color: #e8f1fb; text-shadow: 0 1px 3px #000; max-width: 120px; text-align: center; }
+  .mk-link { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%;
+        background: #2a5f86cc; border: 2px solid #7fc0ee; font-size: 22px; color: #eaf6ff;
+        box-shadow: 0 0 12px #7fc0ee66; }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <div id="viewer"></div>
+    <div id="overlay"></div>
+  </div>
+  <aside id="side">
+    <h1>Palace sandbox</h1>
+    <div class="row">
+      <button id="mode">View mode</button>
+      <button id="b-object">Object</button>
+      <button id="b-link">Door</button>
+    </div>
+    <div class="row">
+      <button id="export">Export</button>
+      <button id="import">Import</button>
+      <button id="reset">Reset</button>
+    </div>
+    <div id="status">loading…</div>
+    <h1>Rooms</h1>
+    <ul id="scenes"></ul>
+    <h1>In this room</h1>
+    <ul id="markers"></ul>
+    <div id="note"></div>
+    <input id="file" type="file" accept="application/json" hidden>
+  </aside>
+</div>
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three/three.module.js",
+    "@photo-sphere-viewer/core": "./vendor/psv/core.js",
+    "@photo-sphere-viewer/cubemap-adapter": "./vendor/psv/cubemap.js"
+  }
+}
+</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
